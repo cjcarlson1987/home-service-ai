@@ -1,0 +1,4 @@
+npx create-expo-app home-service-ai
+cd home-service-ai
+npx expo start
+npx create-expo-app .
